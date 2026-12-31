@@ -30,4 +30,3 @@ jobs:
 
       - name: Wyświetl listę plików po checkout
         run: ls -a
-      
